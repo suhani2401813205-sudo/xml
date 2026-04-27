@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+
+<students>
+  <student>
+    <name>Rahul</name>
+    <course>Computer Engineering</course>
+    <city>Aurangabad</city>
+  </student>
+
+  <student>
+    <name>Priya</name>
+    <course>IT</course>
+    <city>Pune</city>
+  </student>
+</students>

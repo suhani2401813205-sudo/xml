@@ -1,0 +1,7 @@
+<!DOCTYPE students [
+  <!ELEMENT students (student+)>
+  <!ELEMENT student (name, course, city)>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT course (#PCDATA)>
+  <!ELEMENT city (#PCDATA)>
+]>
